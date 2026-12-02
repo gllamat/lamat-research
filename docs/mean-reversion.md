@@ -1,0 +1,9 @@
+# Mean reversion: a reproducible starting point
+
+The original [Lamat mean-reversion tutorial](https://github.com/gllamat/MeanReversion/blob/master/notebooks/MeanReversionTutorial_1.ipynb) uses a 2s/5s/10s Treasury butterfly to introduce an Ornstein–Uhlenbeck (OU) model. This first modernization extracts the butterfly, conditional forecast, half-life and calibration into reusable Python functions. It uses **synthetic data only**; it does not claim an updated market result.
+
+For `dX = theta (mu - X) dt + sigma dW`, the conditional mean is `mu + (x - mu) exp(-theta t)` and conditional variance is `sigma² (1 - exp(-2 theta t)) / (2 theta)`. The example expresses `t` in years, `theta` per year and `sigma` per square root of a year. The estimator fits the exact Gaussian transition by conditional least squares at equally spaced times. It rejects coefficients outside (0, 1); that rejection is not a stationarity test, and a successful fit does not establish a trading opportunity.
+
+The example reads a small, manually specified synthetic rates fixture through `JsonRatesFixture`. Its metadata records source, licence, units, revision policy and missing-data policy; each row records an observation date. The loader rejects incomplete, invalid, non-finite, duplicate or out-of-order data and accepts rates in percent per annum. The fixture computes one illustrative butterfly; the OU series is separately simulated and is not derived from those three rows. The loader does not fill calendar gaps or provide point-in-time revision history. A future real-data provider must address those details and licensing explicitly.
+
+Next work: calendar handling; uncertainty estimates; stationarity and cointegration tests; and a realistic out-of-sample study with explicit costs. Rates and simulated outcomes are illustrative, not evidence of returns.

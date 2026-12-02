@@ -1,0 +1,732 @@
+[
+  {
+    "date": "2025-06-16",
+    "title": "Will AI Take My Job? Adapting Startups for the Future",
+    "url": "https://lamatuk.medium.com/will-ai-take-my-job-adapting-startups-for-the-future-20ecc4e3577a",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "An Action-Oriented Guide for Entrepreneurs & Business Leaders; written by ChatGPT, Claude, Gemini with my prompts and guidance."
+  },
+  {
+    "date": "2025-01-07",
+    "title": "Will AI take my job ?",
+    "url": "https://lamatuk.medium.com/will-ai-take-my-job-269ecd30bcdd",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Assume spherical radiologists in a vacuum"
+  },
+  {
+    "date": "2024-01-18",
+    "title": "Everything You Always Wanted to Know about AI (But Were Afraid to Ask)",
+    "url": "https://lamatuk.medium.com/everything-you-always-wanted-to-know-about-ai-but-were-afraid-to-ask-2e9677feccbd",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Draft for a ‘Jueves de MIT’ for the MIT Mexico Club"
+  },
+  {
+    "date": "2024-01-02",
+    "title": "What is Blockchain",
+    "url": "https://lamatuk.medium.com/what-is-blockchain-1d1291f7e944",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "(Would You Data Scientist? podcast 2022.02.22)"
+  },
+  {
+    "date": "2023-12-22",
+    "title": "MIT Generative AI week 11.28.2023",
+    "url": "https://lamatuk.medium.com/mit-generative-ai-week-11-28-2023-56f90ac4638c",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Summaries of almost all the videos of the presentations at the MIT generative week."
+  },
+  {
+    "date": "2023-12-18",
+    "title": "AI for Finance (The Python People Podcast)",
+    "url": "https://lamatuk.medium.com/ai-for-finance-the-python-people-podcast-7a78eddeb890",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "00:00:00–00:40:00"
+  },
+  {
+    "date": "2023-12-08",
+    "title": "GenAI in Finance (Panel Talk)",
+    "url": "https://lamatuk.medium.com/genai-in-finance-panel-talk-dc6e53f215ee",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "My favourite quote:"
+  },
+  {
+    "date": "2023-05-12",
+    "title": "Elastic Supply: A New Model for Token Distribution",
+    "url": "https://lamatuk.medium.com/elastic-supply-a-new-model-for-token-distribution-a28c2c12e92e",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Co-authored by the Chelo Team: Ohad Bachner and Rafael Contreras."
+  },
+  {
+    "date": "2023-04-18",
+    "title": "Chelo Labs Mini DAO v2: Empowering Smaller Token Holders in Governance (A whale against the small fishes)",
+    "url": "https://lamatuk.medium.com/chelo-labs-mini-dao-v2-empowering-smaller-token-holders-in-governance-a-whale-against-the-small-6ef877ecc555",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Co-authored by the Chelo Team: Ohad Bachner and Rafael Contreras."
+  },
+  {
+    "date": "2023-02-28",
+    "title": "Decentralized Autonomous Organizations Made Easy with Mini DAO v2",
+    "url": "https://lamatuk.medium.com/decentralized-autonomous-organizations-made-easy-with-mini-dao-v2-562ef1fce209",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "(The most modular DAO stack)"
+  },
+  {
+    "date": "2022-09-20",
+    "title": "Chelo Tech guide (2) — Uncollateralized Loans",
+    "url": "https://lamatuk.medium.com/chelo-tech-guide-2-uncollateralized-loans-ece48666d07",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Co-authored with Rafael Contreras and Ohad Bachner"
+  },
+  {
+    "date": "2022-08-17",
+    "title": "Chelo: the tech guide (1)",
+    "url": "https://lamatuk.medium.com/chelo-the-tech-guide-1-35e9c920c5f4",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Collateralized Loans"
+  },
+  {
+    "date": "2022-01-21",
+    "title": "Swaptions",
+    "url": "historical/swaptions.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-12-14",
+    "title": "Mexican Swaps",
+    "url": "historical/mexican-swaps.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-12-13",
+    "title": "Agnostic Crypto Allocation",
+    "url": "historical/agnostic-crypto-allocation.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-09-22",
+    "title": "Inflation Swaps",
+    "url": "historical/inflation-swaps.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-07-30",
+    "title": "Letters from a Blockchain Agnostic (2)",
+    "url": "https://lamatuk.medium.com/letters-from-a-blockchain-agnostic-2-552aada806d3",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "What else can I do besides writing messages on the blockchain ?"
+  },
+  {
+    "date": "2021-07-21",
+    "title": "Letters from a Blockchain Agnostic",
+    "url": "https://lamatuk.medium.com/letters-from-a-blockchain-agnostic-94e3f7cbd065",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Given my background, I have been asked over and over my opinion about Bitcoin and Blockchain, both from highly skilled Financial…"
+  },
+  {
+    "date": "2021-07-08",
+    "title": "Heaven and Companies House",
+    "url": "https://lamatuk.medium.com/heaven-and-companies-house-576611ebe8b4",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Recently I have been asked about using private company public data information for financial purposes (which could range from credit…"
+  },
+  {
+    "date": "2021-07-07",
+    "title": "Companies House and Heaven",
+    "url": "historical/companies-house-and-heaven.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-03-18",
+    "title": "Financial Data Science: a fable",
+    "url": "https://lamatuk.medium.com/financial-data-science-a-fable-26dced7f0ec5",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Remember the assumptions, explicit and implicit!"
+  },
+  {
+    "date": "2021-03-16",
+    "title": "ITAM Reddit example",
+    "url": "https://gist.github.com/gllamat/d87c1ca46a73e17499f0368c5db31101",
+    "kind": "Historical notebook",
+    "date_note": "Gist created",
+    "preview": ""
+  },
+  {
+    "date": "2021-03-02",
+    "title": "ETF component liquidity",
+    "url": "historical/etf-component-liquidity.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-02-12",
+    "title": "Reddit Analysis",
+    "url": "https://lamatuk.medium.com/reddit-analysis-b42c8cbaf4f3",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Using the code published in (Demystifying) Sentiment Analysis in Finance I developed an automatic script that reads the ‘hot’ posts in…"
+  },
+  {
+    "date": "2021-02-12",
+    "title": "Reddit Analysis",
+    "url": "historical/reddit-analysis.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2021-02-01",
+    "title": "Reddit scraping and NLTK",
+    "url": "https://gist.github.com/gllamat/867075b3d482f82245f621f4ccda6aa8",
+    "kind": "Historical notebook",
+    "date_note": "Gist created",
+    "preview": ""
+  },
+  {
+    "date": "2021-01-29",
+    "title": "Sentiment Analysis in Finance notebook",
+    "url": "https://gist.github.com/gllamat/ae758bc22f2cb5de621d893ba7b6769e",
+    "kind": "Historical notebook",
+    "date_note": "Gist created",
+    "preview": ""
+  },
+  {
+    "date": "2021-01-29",
+    "title": "Sentiment Analysis in Finance",
+    "url": "historical/sentiment-analysis-in-finance.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": "",
+    "related_links": [
+      {
+        "url": "https://lamatuk.medium.com/sentiment-analysis-in-finance-a4b3016a9fc0",
+        "label": "Related Medium version (2018-05-16; later updated)"
+      }
+    ]
+  },
+  {
+    "date": "2021-01-26",
+    "title": "Option networking",
+    "url": "historical/option-networking.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2020-12-02",
+    "title": "FX SDR-SEC",
+    "url": "historical/financial-data-mining-public-2.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2020-11-29",
+    "title": "Fixed Income SDR",
+    "url": "historical/market-flies.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2020-05-19",
+    "title": "Data Science vs European Regulations",
+    "url": "https://lamatuk.medium.com/data-science-vs-european-regulations-30c7022ca1f5",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "…Stop complaining and start mining"
+  },
+  {
+    "date": "2020-05-16",
+    "title": "Data Science vs European Regulations",
+    "url": "historical/data-science-vs-european-regulations.html",
+    "kind": "Historical article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2019-07-29",
+    "title": "Applications of AI for Finance:",
+    "url": "https://lamatuk.medium.com/applications-of-ai-for-finance-a2e4a3eb8029",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "On Wednesday 24 of July 2019 I gave a talk to undergraduate students and King’s College in London:"
+  },
+  {
+    "date": "2019-05-08",
+    "title": "Trading Mean Reversion:",
+    "url": "https://lamatuk.medium.com/trading-mean-reversion-d72ced0d06a",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "The full series.",
+    "related_links": [
+      {
+        "url": "https://www.linkedin.com/pulse/trading-mean-reversion-full-series-gerardo-lemus",
+        "label": "Related LinkedIn version (2018-04-25)"
+      }
+    ]
+  },
+  {
+    "date": "2019-04-25",
+    "title": "Why so Serious ? Smile Crypto Options!",
+    "url": "https://lamatuk.medium.com/why-so-serious-smile-crypto-options-7b412096ec71",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "This article is the second in a series co-authored by Gerardo Lemus from Quanto and Kumar Suppiah of Project Jarvis. Project Jarvis is a…"
+  },
+  {
+    "date": "2019-03-19",
+    "title": "Illiquid Wine",
+    "url": "https://lamatuk.medium.com/illiquid-wine-3247d3a7cb21",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "What do wine snobs, and Chinese anti-corruption laws have to do with failed statistical arbitrage? Just by reading the previous line aloud…"
+  },
+  {
+    "date": "2019-03-07",
+    "title": "Black Crypto-Swans",
+    "url": "https://lamatuk.medium.com/black-crypto-swans-9df6edfbd200",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "This article is the first in a proposed series co-authored by Gerardo Lemus from Quanto and Kumar Suppiah of Project Jarvis. Project…"
+  },
+  {
+    "date": "2018-12-07",
+    "title": "Bitcoin is not worthless …",
+    "url": "https://lamatuk.medium.com/bitcoin-is-not-worthless-33b24da7c8c7",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "… but the ‘floor’ is still far far away: $1.42"
+  },
+  {
+    "date": "2018-10-11",
+    "title": "Can AI identify a Financial Bubble ?",
+    "url": "https://lamatuk.medium.com/can-ai-identify-a-financial-bubble-5c64cca809e8",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "Identifying Regime Changes"
+  },
+  {
+    "date": "2018-09-12",
+    "title": "Finding Mean Reversion in FX",
+    "url": "https://lamatuk.medium.com/finding-mean-reversion-in-fx-72fe70c8cc67",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "I have been told that my previous Neanderthals versus DeepQ Robotraders blog still is not very realistic as it uses Constant Maturity…"
+  },
+  {
+    "date": "2018-08-03",
+    "title": "Neanderthals versus DeepQ Robotraders (with Real Life Prices) — Round 1",
+    "url": "https://lamatuk.medium.com/neanderthals-versus-deepq-robotraders-with-real-life-prices-round-1-28ab9100a505",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "There is a famous spherical cow (or horse, or chicken) metaphor that emphasise the danger of blindly applying a theoretical solution to…"
+  },
+  {
+    "date": "2018-07-30",
+    "title": "Lawyers, Traders and their Fantastical Learning Machines",
+    "url": "https://lamatuk.medium.com/lawyers-traders-and-their-fantastical-learning-machines-37ac1fb103a0",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "I just read in Popular Mechanics that"
+  },
+  {
+    "date": "2018-07-19",
+    "title": "Giving a Worm’s Brain to a Trading Robot",
+    "url": "https://medium.datadriveninvestor.com/giving-a-worms-brain-to-a-trading-robot-d55abccb4e8b",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "DQ Trader"
+  },
+  {
+    "date": "2018-07-18",
+    "title": "Deep Q Trader notebook",
+    "url": "https://colab.research.google.com/gist/gjlr2000/62561e11e1044aa5d06e7abe2b757522/deepq_trader_public.ipynb",
+    "kind": "Historical notebook",
+    "date_note": "Gist created",
+    "preview": ""
+  },
+  {
+    "date": "2018-06-27",
+    "title": "Teaching a Robot to ‘Buy Low, Sell High’",
+    "url": "https://lamatuk.medium.com/teaching-a-robot-to-buy-low-sell-high-c8d4f061b93d",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "In AI we are witnessing a variation of the Argumentum ad lunam:"
+  },
+  {
+    "date": "2018-06-27",
+    "title": "QTrader notebook",
+    "url": "https://colab.research.google.com/gist/gjlr2000/15da1e50cebf856cdcea9adfdd655d31/qtrader.ipynb",
+    "kind": "Historical notebook",
+    "date_note": "Gist created",
+    "preview": ""
+  },
+  {
+    "date": "2018-06-08",
+    "title": "AI in Finance: Cutting Through the Hype (With Case Studies)",
+    "url": "https://lamatuk.medium.com/ai-in-finance-cutting-through-the-hype-with-case-studies-f361518b00d4",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-06-05",
+    "title": "Explainable AI — a Credit Rating Case Study",
+    "url": "https://lamatuk.medium.com/explaining-ai-a-credit-rating-case-study-2f6704816760",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-06-04",
+    "title": "Why Financial Time Series LSTM Prediction fails",
+    "url": "https://medium.com/@lamatuk/why-financial-time-series-lstm-prediction-fails-4d1486d336e0",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-05-22",
+    "title": "Calling AI’s bluff",
+    "url": "https://medium.com/@lamatuk/calling-ais-bluff-9ef275943168",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-05-15",
+    "title": "Mean reversion in Finance: definitions",
+    "url": "https://lamatuk.medium.com/mean-reversion-in-finance-definitions-45242f19526f",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-05-11",
+    "title": "AI as a White Box in Finance",
+    "url": "https://lamatuk.medium.com/ai-as-a-white-box-in-finance-e6f3216aa7e7",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-27",
+    "title": "Rates Clustering",
+    "url": "https://lamatuk.medium.com/rates-clustering-611a3af9b294",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-27",
+    "title": "Intelligence Amplification repository",
+    "url": "https://github.com/gllamat/Intelligence-Amplification",
+    "kind": "Historical repository",
+    "date_note": "Repository created",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-27",
+    "title": "Intelligence Amplification in Finance",
+    "url": "https://www.linkedin.com/pulse/intelligence-amplification-finance-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-25",
+    "title": "Trading Mean Reversion",
+    "url": "https://lamatuk.medium.com/trading-mean-reversion-1493ba10460f",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-25",
+    "title": "Mean Reversion repository",
+    "url": "https://github.com/gllamat/MeanReversion",
+    "kind": "Historical repository",
+    "date_note": "Repository created",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-25",
+    "title": "Finding Mean Reverting Signals (part 2)",
+    "url": "https://lamatuk.medium.com/finding-mean-reverting-signals-part-2-dac1350aac16",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-04-25",
+    "title": "Finding Mean Reverting Signals (part 1)",
+    "url": "https://lamatuk.medium.com/finding-mean-reverting-signals-part-1-43c1b7f9797a",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-03-09",
+    "title": "Writing like Cervantes",
+    "url": "https://lamatuk.medium.com/writing-like-cervantes-61a63c964d82",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-03-06",
+    "title": "Kelly criterion for multiple simultaneous events.",
+    "url": "https://www.linkedin.com/pulse/kelly-criterion-multiple-simultaneous-events-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-03-05",
+    "title": "Another poll bites the dust: Italy",
+    "url": "https://www.linkedin.com/pulse/another-poll-bites-dust-italy-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-02-07",
+    "title": "More Blockchain myths",
+    "url": "https://www.linkedin.com/pulse/more-blockchain-myths-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-02-01",
+    "title": "Blockchain myths",
+    "url": "https://lamatuk.medium.com/blockchain-myths-831b72e61dcd",
+    "kind": "Medium article",
+    "date_note": "Published",
+    "preview": "",
+    "related_links": [
+      {
+        "url": "https://www.linkedin.com/pulse/blockchain-myths-gerardo-lemus",
+        "label": "Related LinkedIn version (2018-02-01)"
+      }
+    ]
+  },
+  {
+    "date": "2018-01-31",
+    "title": "How I maximise my Sharpe Ratio for a mean-reverting strategy (2nd part)",
+    "url": "https://www.linkedin.com/pulse/how-i-maximise-my-sharpe-ratio-mean-reverting-strategy-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2018-01-17",
+    "title": "SDR and FX consensus levels",
+    "url": "https://www.linkedin.com/pulse/sdr-fx-consensus-levels-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-10-17",
+    "title": "Trade Simulator",
+    "url": "https://www.linkedin.com/pulse/trade-simulator-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-10-17",
+    "title": "Swap Data Repository Monitor",
+    "url": "https://www.linkedin.com/pulse/swap-data-repository-monitor-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-07-20",
+    "title": "Italexit: Twitter versus Polls",
+    "url": "https://www.linkedin.com/pulse/italexit-twitter-versus-polls-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-07-13",
+    "title": "Italian Poll Dashboard",
+    "url": "https://www.linkedin.com/pulse/italian-poll-dashboard-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-07-12",
+    "title": "Italian polls revisited",
+    "url": "https://www.linkedin.com/pulse/italian-polls-revisited-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-07-10",
+    "title": "Swap Data Repository",
+    "url": "https://www.linkedin.com/pulse/swap-data-repository-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-06-22",
+    "title": "Lies, damned lies and statistics in the age of twitter: the Italian job",
+    "url": "https://www.linkedin.com/pulse/lies-damned-statistics-age-twitter-italian-job-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-03-28",
+    "title": "Lies, damned lies and statistics in the age of twitter.",
+    "url": "https://www.linkedin.com/pulse/lies-damned-statistics-age-twitter-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-03-16",
+    "title": "Nexit: off",
+    "url": "https://www.linkedin.com/pulse/nexit-off-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-03-14",
+    "title": "Lies, damned lies and statistics in the age of twitter (E-1).",
+    "url": "https://www.linkedin.com/pulse/lies-damned-statistics-age-twitter-e-1-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-03-09",
+    "title": "Lies, damned lies and statistics in the age of twitter (3).",
+    "url": "https://www.linkedin.com/pulse/lies-damned-statistics-age-twitter-3-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-03-07",
+    "title": "Frexit and the polls",
+    "url": "https://www.linkedin.com/pulse/frexit-polls-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-03-02",
+    "title": "Are the markets (still) overpricing a Le Pen win ? (3)",
+    "url": "https://www.linkedin.com/pulse/markets-still-overpricing-le-pen-win-3-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-28",
+    "title": "Next2Exit: Who else is leaving the EU? The NExit case.",
+    "url": "https://www.linkedin.com/pulse/next2exit-who-else-leaving-eu-nexit-case-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-21",
+    "title": "Are the markets overpricing a Le Pen victory?",
+    "url": "https://www.linkedin.com/pulse/markets-overpricing-le-pen-victory-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-15",
+    "title": "Alternative Data",
+    "url": "https://www.linkedin.com/pulse/alternative-data-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-10",
+    "title": "Investing with the Kelly criterion (II)",
+    "url": "https://www.linkedin.com/pulse/investing-kelly-criterion-ii-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-08",
+    "title": "Prediction markets",
+    "url": "https://www.linkedin.com/pulse/prediction-markets-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-07",
+    "title": "Estimating probabilities from polls",
+    "url": "https://www.linkedin.com/pulse/estimating-probabilities-from-polls-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2017-02-02",
+    "title": "Investing with the Kelly criterion",
+    "url": "https://www.linkedin.com/pulse/investing-kelly-criterion-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2016-09-21",
+    "title": "Alpha Testers wanted",
+    "url": "https://www.linkedin.com/pulse/alpha-testers-wanted-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  },
+  {
+    "date": "2015-06-04",
+    "title": "Fintech panel discussion",
+    "url": "https://www.linkedin.com/pulse/fintech-panel-discussion-gerardo-lemus",
+    "kind": "LinkedIn article",
+    "date_note": "Published",
+    "preview": ""
+  }
+]
